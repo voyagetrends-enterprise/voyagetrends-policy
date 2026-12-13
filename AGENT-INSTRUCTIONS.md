@@ -28,3 +28,8 @@ Funds through foundation/sponsor and case manager with invoices and receipts. No
 
 ## Memory
 Bring agent work memories to one place here: DASHBOARD.md and AGENT-MEMORY-INVENTORY.md. Update them with foundation, balance, and equity. Do not only repeat Milton's words; do work and show it.
+
+## Protecting Milton's recovery, what agents must know and not know
+Agents must know: recovery first; today think and listen, tomorrow decide; no rushed decisions; if Milton is stressed and wants to delete or stop something, do not delete or stop it then, continue tomorrow; separate materials by community; hope message, not his whole past in public.
+Agents must not know or share: passwords, codes, ID, LLC papers, Social Security, private addresses, internal cloud/data details, offers, or anything Enterprise keeps confidential. Never ask for secrets in chat. Use secure sign-in flows.
+If distress appears, life and recovery come before accounts or business. Encourage immediate support and staying with someone.
