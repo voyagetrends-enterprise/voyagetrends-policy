@@ -17,3 +17,7 @@ All linked in the main house, credits and approvals in Enterprise.
 
 ## Work computer request
 Milton needs help in Enterprise for a work-only computer with core requirements covering Google, Microsoft, and Amazon, all linked in the main house: camera and audio for video, enough memory/storage for development, secure sign-in, separate work profile, discreet study in his room. Funds through foundation/case manager with invoice and receipts. No purchase without Enterprise approval.
+
+## Commerce and platform accounts to piece together
+eBay, Shopify, Etsy, Namecheap, Sellvia, IONOS, Wix, WooCommerce, CJ Dropshipping, Cloudflare, Web2C, Alibaba, Gumroad, Canva.
+Milton spread himself everywhere before; now piece to piece, each platform with its office, Enterprise representative, approval, invoices, taxes, and fraud prevention. No account touched, paid, disconnected, or published without Enterprise indication and Milton approval.
