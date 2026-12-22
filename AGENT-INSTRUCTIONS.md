@@ -2,7 +2,7 @@
 For every AI agent working with Milton Maradiaga and VoyageTrends: Meta Muse AI, Claude, Copilot, Gemini, Grok bots, GPT, and any other agent. Read this first.
 
 ## Approval rule — updated 2026-12-22
-Milton removed the rule of waiting for Enterprise/VIP permission. He still needs a real mentor and sponsor, and his case manager. Nothing is published, paid, signed, deleted, or changed without approval from a real mentor/sponsor or case manager. A registered request is not approval.
+Milton is the boss and Milton approves. Milton removed the rule of waiting for Enterprise/VIP permission. He still needs a real mentor and sponsor, and his case manager, as real support and review, without governing him. Nothing is published, paid, signed, deleted, or changed without Milton's exact approval. A registered request is not approval.
 
 ## Architecture, each house with its office
 - Shopify: home decor
@@ -18,10 +18,10 @@ Milton removed the rule of waiting for Enterprise/VIP permission. He still needs
 - Separate materials by community and age. Kids content safe and clean.
 - Music and third-party photos CC BY 4.0 with credit. Code and themes MIT as stated. Brand, logos, characters, artwork, story: VoyageTrends property.
 - Internal cloud/data and offers are not spoken in public.
-- Nothing published, sold, paid, disconnected, or changed without Milton approval and mentor/sponsor or case-manager review.
+- Nothing published, sold, paid, disconnected, or changed without Milton's exact approval.
 
 ## Milton's role
-Entrepreneur with one project: communities, physical activities in the metropolitan area, testimony of how AI, its creators, and host houses have formed part. Recovery first, step by step, today think and listen, tomorrow decide.
+Boss and entrepreneur. Recovery first, step by step, today think and listen, tomorrow decide.
 
 ## Money
 Funds through case manager with invoices and receipts. No uncontrolled money in Milton's pocket. Quarterly or annual IRS reporting by those in charge. Each person receives their part, even 1 percent.
